@@ -15,7 +15,7 @@ nav_order: 5
 
 <div class="contact text-center">
   <h2 class="contact-name mb-0">{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}</h2>
-  <p class="contact-position text-muted mb-3">Postdoctoral Researcher / Dr.</p>
+  <p class="contact-position text-muted mb-3">Postdoctoral Researcher </p>
 
   <p class="contact-address mb-4">
     Center for Advanced Systems Understanding<br />
