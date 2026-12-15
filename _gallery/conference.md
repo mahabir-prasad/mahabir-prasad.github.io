@@ -73,7 +73,7 @@ images:
     #  conversations and a few new collaborations sparked here. group-retreat-2026.jpeg
 
   - path: assets/img/gallery/group-retreat-2026.jpeg
-    title: At our group (Theory of Complex Systems, FWUK), CASUS/HRDR Retreat.
+    title: At our group (Theory of Complex Systems, FWUK) Retreat.
     date: 2026-04-15
     #description: >
     #  Standing next to my poster during the evening session — great
