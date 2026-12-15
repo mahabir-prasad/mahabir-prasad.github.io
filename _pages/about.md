@@ -6,7 +6,7 @@ subtitle:  #<a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: profile-pic-mp3.png
+  image: about-picture-1.png
   image_circular: true # crops the image to make it circular
   more_info: >
     <p>Center for Advanced Systems Understanding</p>
